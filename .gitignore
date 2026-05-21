@@ -1,34 +1,24 @@
-# Prerequisites
+# =========================
+# C/C++ build artifacts
+# =========================
 *.d
-
-# Compiled Object files
 *.slo
 *.lo
 *.o
 *.obj
-
-# Precompiled Headers
 *.gch
 *.pch
 
-# Linker files
+# Linker/debug files
 *.ilk
-
-# Debugger Files
 *.pdb
+*.dwo
 
-# Compiled Dynamic libraries
+# Libraries
 *.so
+*.so.*
 *.dylib
 *.dll
-*.so.*
-
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
 *.lai
 *.la
 *.a
@@ -39,12 +29,18 @@
 *.out
 *.app
 
+# =========================
 # Build directories
+# =========================
 build/
 Build/
 build-*/
+bin/
+obj/
 
+# =========================
 # CMake generated files
+# =========================
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
@@ -52,18 +48,54 @@ Makefile
 install_manifest.txt
 compile_commands.json
 
-# Temporary files
+# =========================
+# Package managers
+# =========================
+vcpkg_installed/
+
+# =========================
+# Test/cache/temp files
+# =========================
+Testing/
+.cache/
 *.tmp
 *.log
 *.bak
 *.swp
 
-# vcpkg
-vcpkg_installed/
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
 
-# debug information files
-*.dwo
+# =========================
+# IDE/editor files
+# =========================
+.vscode/
+.idea/
 
-# test output & cache
-Testing/
-.cache/
+# =========================
+# Python / notebooks
+# =========================
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# =========================
+# MATLAB
+# =========================
+*.asv
+*.m~
+slprj/
+*.slxc
+
+# =========================
+# Generated project outputs
+# =========================
+outputs/
+results/
+generated/
